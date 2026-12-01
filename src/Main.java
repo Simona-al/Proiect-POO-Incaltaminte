@@ -82,7 +82,7 @@ public class Main {
         System.out.println("\nIntrodu pretul maxim pentru pantof:");
         double pretMaxim = sc.nextDouble();
 
-        sc.nextLine(); // consumă Enter-ul rămas
+        sc.nextLine(); // consuma Enter-ul ramas
 
         System.out.println("Introdu marca pantofului:");
         String marca = sc.nextLine();
@@ -100,8 +100,15 @@ public class Main {
 
         filtrareGhete(ghete, tip, marime, impermeabila);
 
+
+
         System.out.println("-------TESTARI 13-------");
-        testareObiecte();
+        //testareObiecte();
+        //testareVectori();
+        testareFiltrare13(sc);
+
+
+
         System.out.println("-------TESTARI 14-------");
         System.out.println("===== Incaltaminte =====");
 
@@ -379,7 +386,10 @@ public class Main {
         }
         if(gasit==false){System.out.println("Nu s-a gasit nicio gheata cu specificatiile introduse!");}
     }
-    //Metode de filtrare 13
+
+
+
+    //********** Metode filtrare 13 **********
     public static void testareObiecte() {
 
         System.out.println("===== PAPUCI =====");
@@ -419,9 +429,8 @@ public class Main {
         System.out.println("Originalul s2 a ramas: stil " + s2.getStil() + ", inchidere " + s2.getTipInchidere());
     }
 
-    public static void testareVectori(){
-        System.out.println("\n\n===== VECTOR PAPUCI =====");
-
+    // CREARE VECTOR PAPUCI
+    public static Object[] creareVectorPapuci() {
         Object[] papuci = new Object[10];
         papuci[0] = new Papuci(25, "Crocs", "Cauciuc", "Verde", 150, 40, "De plaja", false, 1.5, true, 180);
         papuci[1] = new Papuci(10, "Rieker", "Lana", "Gri", 120, 38, "De casa", true, 1.0, false, 250);
@@ -433,14 +442,11 @@ public class Main {
         papuci[7] = new Papuci(2, "Scholl", "Pluta", "Maro", 320, 41, "Medicinali", false, 3.0, true, 260);
         papuci[8] = new Papuci(20, "Pepco", "Textil", "Alb", 40, 36, "De casa", true, 0.8, false, 150);
         papuci[9] = new Papuci(12, "Nike", "Spuma", "Gri", 180, 44, "De afara", false, 2.2, true, 230);
+        return papuci;
+    }
 
-        for (int i = 0; i < papuci.length; i++) {
-            System.out.println("\n*** Papucii cu numarul " + (i + 1));
-            ((Papuci) papuci[i]).afisare();
-        }
-
-        System.out.println("\n\n===== VECTOR SANDALE =====");
-
+    // CREARE VECTOR SANDALE
+    public static Object[] creareVectorSandale() {
         Object[] sandale = new Object[10];
         sandale[0] = new Sandale(12, "Birkenstock", "Piele", "Maro", 450, 39, "Catarama", 2, 3.0, false, "Casual");
         sandale[1] = new Sandale(8, "Teva", "Textil", "Negru", 300, 42, "Scai", 3, 2.0, true, "Sport");
@@ -452,12 +458,75 @@ public class Main {
         sandale[7] = new Sandale(9, "Salomon", "Textil", "Gri", 400, 43, "Siret", 3, 2.0, true, "Sport");
         sandale[8] = new Sandale(14, "Deichmann", "Sintetic", "Negru", 150, 40, "Scai", 2, 1.5, false, "Casual");
         sandale[9] = new Sandale(6, "Ecco", "Piele", "Maro", 480, 41, "Catarama", 3, 2.5, true, "Casual");
+        return sandale;
+    }
 
+    public static void testareVectori() {
+        System.out.println("\n\n===== VECTOR PAPUCI =====");
+        Object[] papuci = creareVectorPapuci();
+        for (int i = 0; i < papuci.length; i++) {
+            System.out.println("\n*** Papucii cu numarul " + (i + 1));
+            ((Papuci) papuci[i]).afisare();
+        }
+
+        System.out.println("\n\n===== VECTOR SANDALE =====");
+        Object[] sandale = creareVectorSandale();
         for (int i = 0; i < sandale.length; i++) {
             System.out.println("\n*** Sandalele cu numarul " + (i + 1));
             ((Sandale) sandale[i]).afisare();
         }
     }
+
+    public static void filtrarePapuci(Object[] papuci, double pretMaxim, String tip) {
+        boolean gasit = false;
+        for (int i = 0; i < papuci.length; i++) {
+            Papuci p = (Papuci) papuci[i];
+            if (p.getPret() <= pretMaxim && p.getTipPapuc().equalsIgnoreCase(tip)) {
+                p.afisare();
+                gasit = true;
+            }
+        }
+        if (!gasit) {
+            System.out.println("Nu s-au gasit papuci care sa indeplineasca conditiile introduse!");
+        }
+    }
+
+    public static void filtrareSandale(Object[] sandale, int marime, boolean rezistentaApa) {
+        boolean gasit = false;
+        for (int i = 0; i < sandale.length; i++) {
+            Sandale s = (Sandale) sandale[i];
+            if (s.getMarime() == marime && s.getRezistentApa() == rezistentaApa) {
+                s.afisare();
+                gasit = true;
+            }
+        }
+        if (!gasit) {
+            System.out.println("Nu s-au gasit sandale care sa indeplineasca conditiile introduse!");
+        }
+    }
+
+    public static void testareFiltrare13(Scanner sc) {
+        Object[] papuci = creareVectorPapuci();
+        Object[] sandale = creareVectorSandale();
+
+        System.out.println("\n----FILTRAREA PAPUCILOR----");
+        System.out.println("Introdu pretul maxim:");
+        double pretMaxim = sc.nextDouble();
+        sc.nextLine();
+        System.out.println("Introdu tipul papucilor (De casa / De afara / De plaja / Medicinali):");
+        String tip = sc.nextLine();
+        filtrarePapuci(papuci, pretMaxim, tip);
+
+        System.out.println("\n----FILTRAREA SANDALELOR----");
+        System.out.println("Introdu marimea:");
+        int marime = sc.nextInt();
+        System.out.println("Sa fie rezistente la apa? (true/false)");
+        boolean rezistenta = sc.nextBoolean();
+        filtrareSandale(sandale, marime, rezistenta);
+    }
+
+
+
     //Metode de filtrare 14
     //METODA FILTRARE VECTOR PANTOFI-CASUAL
     public static void filtruPantofiCasual(Object[] o,int an,String colaborator)
