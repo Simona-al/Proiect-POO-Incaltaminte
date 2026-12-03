@@ -1,9 +1,10 @@
 import java.util.Scanner;
+import java.io.*;
 public class Test12 {
     public static void main(String[] args){
 
         //Testare constructori
-        Incaltaminte i1=new Incaltaminte();
+        /*Incaltaminte i1=new Incaltaminte();
         Incaltaminte i2=new Incaltaminte(70,"Nike","Piele","Alb",650,37);
         Incaltaminte i3=new Incaltaminte(i2);
 
@@ -44,7 +45,7 @@ public class Test12 {
         g2.afisare();
         g2.esteDisponibil();
         g3.afisare();
-        g3.esteDisponibil();
+        g3.esteDisponibil();*/
 
         //Testare vectori
         Object[] pantofi=new Object[10];
@@ -72,6 +73,20 @@ public class Test12 {
         ghete[7] = new Gheata(18, "Salomon", "Textil", "Albastru", 650, 41, "Cauciuc", "Drumetie", "Impermeabil", 3.5, true);
         ghete[8] = new Gheata(22, "Nike", "Textil", "Alb", 500, 39, "Cauciuc", "Sport", "Textil", 1.8, true);
         ghete[9] = new Gheata(12, "Reserved", "Piele naturala", "Visiniu", 460, 38, "Sintetica", "Casual", "Cu blana", 2.7, false);
+
+        //Apel scriere fisier pantofi.txt
+        scrierePantofi(pantofi);
+
+        //Apel scriere fisier ghete.txt
+        scriereGhete(ghete);
+
+        //Apel citire din fisier pantofi.txt
+        System.out.println("\nPANTOFII CITITI DIN FISIER:");
+        citireFisierP("pantofi.txt");
+
+        //Apel citire din fiser ghete.txt
+        System.out.println("\nGHETELE CITITE DIN FISIER:");
+        citireFisierP("ghete.txt");
 
         //Afisare vectori
         for(int i=0;i<pantofi.length;i++){
@@ -128,6 +143,62 @@ public class Test12 {
             }
         }
         if(gasit==false){System.out.println("Nu s-a gasit nicio gheata cu specificatiile introduse!");}
+    }
+
+    public static void scrierePantofi(Object[] pantofi) {
+        try (PrintWriter pw = new PrintWriter(new FileWriter("pantofi.txt"))) {
+
+            for (int i = 0; i < pantofi.length; i++) {
+                pw.println(pantofi[i].toString());
+            }
+
+            System.out.println("Pantofii au fost salvati in fisier!");
+
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea in fisier!");
+        }
+    }
+
+    public static void citireFisierP(String numeFisier) {
+        try (BufferedReader br = new BufferedReader(new FileReader(numeFisier))) {
+
+            String linie;
+
+            while ((linie = br.readLine()) != null) {
+                System.out.println(linie);
+            }
+
+        } catch (IOException e) {
+            System.out.println("Eroare la citirea fisierului!");
+        }
+    }
+
+    public static void scriereGhete(Object[] ghete) {
+        try (PrintWriter pw = new PrintWriter(new FileWriter("ghete.txt"))) {
+
+            for (int i = 0; i < ghete.length; i++) {
+                pw.println(ghete[i].toString());
+            }
+
+            System.out.println("Ghetele au fost salvati in fisier!");
+
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea in fisier!");
+        }
+    }
+
+    public static void citireFisierG(String numeFisier) {
+        try (BufferedReader br = new BufferedReader(new FileReader(numeFisier))) {
+
+            String linie;
+
+            while ((linie = br.readLine()) != null) {
+                System.out.println(linie);
+            }
+
+        } catch (IOException e) {
+            System.out.println("Eroare la citirea fisierului!");
+        }
     }
 
 }
