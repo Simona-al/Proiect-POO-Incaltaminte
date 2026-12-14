@@ -1,0 +1,120 @@
+
+Stoc: 0
+Marca: Necunoscuta
+Materialul: Necunoscut
+Culoare: Negru
+Pretul: 0.0
+Marimea: 0
+Tip talpa: Sintetica
+Tip gheata: Casual
+Captuseala: textil
+Grosime talpa: 0.0
+Este impermeabila: false
+
+Stoc: 30
+Marca: Dr. Martens
+Materialul: Piele
+Culoare: Maro
+Pretul: 700.0
+Marimea: 38
+Tip talpa: Cauciuc
+Tip gheata: Iarna
+Captuseala: Cu blana
+Grosime talpa: 2.5
+Este impermeabila: true
+
+Stoc: 30
+Marca: Dr. Martens
+Materialul: Piele
+Culoare: Maro
+Pretul: 700.0
+Marimea: 38
+Tip talpa: Cauciuc
+Tip gheata: Iarna
+Captuseala: Cu blana
+Grosime talpa: 2.5
+Este impermeabila: true
+
+Stoc: 20
+Marca: Timberland
+Materialul: Piele naturala
+Culoare: Galben
+Pretul: 850.0
+Marimea: 39
+Tip talpa: Cauciuc
+Tip gheata: Drumetie
+Captuseala: Textil
+Grosime talpa: 3.0
+Este impermeabila: true
+
+Stoc: 15
+Marca: Deichmann
+Materialul: Piele ecologica
+Culoare: Negru
+Pretul: 300.0
+Marimea: 37
+Tip talpa: Sintetica
+Tip gheata: Iarna
+Captuseala: Cu blana
+Grosime talpa: 2.0
+Este impermeabila: false
+
+Stoc: 25
+Marca: CCC
+Materialul: Piele
+Culoare: Gri
+Pretul: 420.0
+Marimea: 40
+Tip talpa: Cauciuc
+Tip gheata: Casual
+Captuseala: Textil
+Grosime talpa: 1.5
+Este impermeabila: true
+
+Stoc: 10
+Marca: Zara
+Materialul: Piele ecologica
+Culoare: Bej
+Pretul: 380.0
+Marimea: 36
+Tip talpa: Sintetica
+Tip gheata: Iarna
+Captuseala: Cu blana
+Grosime talpa: 2.2
+Este impermeabila: false
+
+Stoc: 18
+Marca: Salomon
+Materialul: Textil
+Culoare: Albastru
+Pretul: 650.0
+Marimea: 41
+Tip talpa: Cauciuc
+Tip gheata: Drumetie
+Captuseala: Impermeabil
+Grosime talpa: 3.5
+Este impermeabila: true
+
+Stoc: 22
+Marca: Nike
+Materialul: Textil
+Culoare: Alb
+Pretul: 500.0
+Marimea: 39
+Tip talpa: Cauciuc
+Tip gheata: Sport
+Captuseala: Textil
+Grosime talpa: 1.8
+Este impermeabila: true
+
+Stoc: 12
+Marca: Reserved
+Materialul: Piele naturala
+Culoare: Visiniu
+Pretul: 460.0
+Marimea: 38
+Tip talpa: Sintetica
+Tip gheata: Casual
+Captuseala: Cu blana
+Grosime talpa: 2.7
+Este impermeabila: false

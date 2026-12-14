@@ -1,0 +1,120 @@
+
+Stoc: 0
+Marca: Necunoscuta
+Materialul: Necunoscut
+Culoare: Negru
+Pretul: 0.0
+Marimea: 0
+Tip toc: Fara toc
+Forma varf: Rotund
+Destinatie: Casual
+Inaltime toc: 0.0
+Numar accesorii: 0
+
+Stoc: 50
+Marca: Anna Cori
+Materialul: Piele naturala
+Culoare: Roz pudra
+Pretul: 330.0
+Marimea: 36
+Tip toc: Fara toc
+Forma varf: Rotund
+Destinatie: Casual
+Inaltime toc: 0.0
+Numar accesorii: 2
+
+Stoc: 50
+Marca: Anna Cori
+Materialul: Piele naturala
+Culoare: Roz pudra
+Pretul: 330.0
+Marimea: 36
+Tip toc: Fara toc
+Forma varf: Rotund
+Destinatie: Casual
+Inaltime toc: 0.0
+Numar accesorii: 2
+
+Stoc: 20
+Marca: Deichmann
+Materialul: Piele ecologica
+Culoare: Negru
+Pretul: 250.0
+Marimea: 37
+Tip toc: Toc gros
+Forma varf: Patrat
+Destinatie: Elegant
+Inaltime toc: 5.0
+Numar accesorii: 1
+
+Stoc: 15
+Marca: Zara
+Materialul: Piele naturala
+Culoare: Bej
+Pretul: 450.0
+Marimea: 38
+Tip toc: Toc subtire
+Forma varf: Ascutit
+Destinatie: Elegant
+Inaltime toc: 8.0
+Numar accesorii: 3
+
+Stoc: 30
+Marca: CCC
+Materialul: Textil
+Culoare: Alb
+Pretul: 180.0
+Marimea: 39
+Tip toc: Fara toc
+Forma varf: Rotund
+Destinatie: Sport
+Inaltime toc: 0.0
+Numar accesorii: 0
+
+Stoc: 12
+Marca: Guess
+Materialul: Piele ecologica
+Culoare: Rosu
+Pretul: 520.0
+Marimea: 37
+Tip toc: Toc cui
+Forma varf: Ascutit
+Destinatie: De ocazie
+Inaltime toc: 10.0
+Numar accesorii: 4
+
+Stoc: 25
+Marca: Nike
+Materialul: Textil
+Culoare: Gri
+Pretul: 390.0
+Marimea: 40
+Tip toc: Fara toc
+Forma varf: Rotund
+Destinatie: Sport
+Inaltime toc: 0.0
+Numar accesorii: 2
+
+Stoc: 18
+Marca: Puma
+Materialul: Piele naturala
+Culoare: Maro
+Pretul: 290.0
+Marimea: 36
+Tip toc: Toc mic
+Forma varf: Patrat
+Destinatie: Casual
+Inaltime toc: 3.0
+Numar accesorii: 1
+
+Stoc: 10
+Marca: Reserved
+Materialul: Piele ecologica
+Culoare: Albastru
+Pretul: 210.0
+Marimea: 38
+Tip toc: Toc gros
+Forma varf: Rotund
+Destinatie: Casual
+Inaltime toc: 4.0
+Numar accesorii: 2
