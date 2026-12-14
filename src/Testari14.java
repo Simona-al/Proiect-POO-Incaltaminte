@@ -223,73 +223,70 @@ public class Testari14 {
         pantofi_casual[8] = new PantofCasual(14, "TOMMY HILFIGER", "PIELE", "MARO",  450.0, 42, 2018, false, 9,  "",        "PORTUGALIA");
         pantofi_casual[9] = new PantofCasual(2,  "DR. MARTENS","PIELE",   "VISINIU", 700.0, 41, 2017, true,  16, "RICK OWENS", "ANGLIA");
 
-        for(int i=0;i<=9;i++)
-        {
-            System.out.println("PRODUSUL CU NUMARUL "+(i+1));
-            ((PantofCasual) pantofi_casual[i]).afisare();
-        }
-        //TESTAREA METODELOR DE FILTRARE
-        //GHETE DRUMETIE
-        System.out.println("----FILTAREA PRODUSELOR DE TIP GHETE DE DRUMETIE----");
-        Scanner sc = new Scanner(System.in);
-        System.out.println("Intoroduceti pretul maxim al produsului dorit - ");
-        double pret = sc.nextDouble();
-        sc.nextLine();
-        System.out.println("Introduceti materialul dorit - ");
-        String material = sc.nextLine();
+//        for(int i=0;i<=9;i++)
+//        {
+//            System.out.println("PRODUSUL CU NUMARUL "+(i+1));
+//            ((PantofCasual) pantofi_casual[i]).afisare();
+//        }
+//        //TESTAREA METODELOR DE FILTRARE
+//        //GHETE DRUMETIE
+//        System.out.println("----FILTAREA PRODUSELOR DE TIP GHETE DE DRUMETIE----");
+//        Scanner sc = new Scanner(System.in);
+//        System.out.println("Intoroduceti pretul maxim al produsului dorit - ");
+//        double pret = sc.nextDouble();
+//        sc.nextLine();
+//        System.out.println("Introduceti materialul dorit - ");
+//        String material = sc.nextLine();
+//
+//        filtruGheteDrumetie(ghete_drumetie,pret,material);
+//
+//        //PANTOFI CASUAL
+//        System.out.println("----FILTAREA PRODUSELOR DE TIP PANTOF CASUAL ----");
+//        System.out.println("Introduceti anul de fabricatie dorit- " );
+//        int an = sc.nextInt();
+//        sc.nextLine();
+//        System.out.println("Introduceti DESIGNER - ");
+//        String designer = sc.nextLine();
 
-        filtruGheteDrumetie(ghete_drumetie,pret,material);
+//        filtruPantofiCasual(pantofi_casual,an,designer);
 
-        //PANTOFI CASUAL
-        System.out.println("----FILTAREA PRODUSELOR DE TIP PANTOF CASUAL ----");
-        System.out.println("Introduceti anul de fabricatie dorit- " );
-        int an = sc.nextInt();
-        sc.nextLine();
-        System.out.println("Introduceti DESIGNER - ");
-        String designer = sc.nextLine();
 
-      filtruPantofiCasual(pantofi_casual,an,designer);
 
 
 
 
 
     }
-//METODA FILTRARE VECTOR PANTOFI-CASUAL
-    public static void filtruPantofiCasual(Object[] o,int an,String colaborator)
-    {
-        int contor=0;
-        for(int i = 0;i<o.length;i++)
-        {
 
-            if ((an == ((PantofCasual)o[i]).getAnFabricatie()) && (colaborator.equalsIgnoreCase(((PantofCasual)o[i]).getDesignerColaborator())))
-            {
-                ((PantofCasual)o[i]).afisare();
+    //METODA FILTRARE VECTOR PANTOFI-CASUAL
+    public static void filtruPantofiCasual(Object[] o, int an, String colaborator) {
+        int contor = 0;
+        for (int i = 0; i < o.length; i++) {
+
+            if ((an == ((PantofCasual) o[i]).getAnFabricatie()) && (colaborator.equalsIgnoreCase(((PantofCasual) o[i]).getDesignerColaborator()))) {
+                ((PantofCasual) o[i]).afisare();
                 contor++;
+            }
         }
-        }
-        if(contor != 0){
-        System.out.println("Au fost gasite "+contor+" perechi de pantofi casual care se potrivesc cerinelor alese");
-        }else
+        if (contor != 0) {
+            System.out.println("Au fost gasite " + contor + " perechi de pantofi casual care se potrivesc cerinelor alese");
+        } else
             System.out.println("NU exita pantofi casual care sa indeplineasca cerintele precizate!!!");
     }
 
     //METODA FILTRARE VECTOR GHETE DRUMETIE
-    public static void filtruGheteDrumetie(Object[] o,double p,String material)
-    { int contor =0;
-        for(int i = 0;i<o.length; i++)
-        {
-            if ((p >= ((GheteDrumetie) o[i]).getPret() )&& (material.equalsIgnoreCase(((GheteDrumetie)o[i]).getMaterial())))
-            {
-                ((GheteDrumetie)o[i]).afisare();
+    public static void filtruGheteDrumetie(Object[] o, double p, String material) {
+        int contor = 0;
+        for (int i = 0; i < o.length; i++) {
+            if ((p >= ((GheteDrumetie) o[i]).getPret()) && (material.equalsIgnoreCase(((GheteDrumetie) o[i]).getMaterial()))) {
+                ((GheteDrumetie) o[i]).afisare();
                 contor++;
 
             }
         }
-        if(contor!=0){
-            System.out.println("Au fost gasite "+contor+" perechi de ghete de drumetie care indeplinesc criteriile alese.");
-        }else
-        {
+        if (contor != 0) {
+            System.out.println("Au fost gasite " + contor + " perechi de ghete de drumetie care indeplinesc criteriile alese.");
+        } else {
             System.out.println("NU exista ghete de drumetie cu specificatiile alese");
         }
     }

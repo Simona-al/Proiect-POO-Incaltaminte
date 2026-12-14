@@ -83,11 +83,11 @@ public class GheteDrumetie extends Incaltaminte {
 	public void afisare(){
 		if(getStoc()!=0){
 		System.out.println(" Ghete de drumetie "+getMarca()+" adecvate sezonului de " +sezon+
-				"Specificatii:\nfactor aderenta-"+factorAderenta+"\ngreutate talpa-"+greutateTalpa+"\nmaterial-"+getMaterial()+
+				"\nSpecificatii:\nfactor aderenta-"+factorAderenta+"\ngreutate talpa-"+greutateTalpa+"\nmaterial-"+getMaterial()+
 				(exclusivOnline==true? "\nProdus disponibil doar pe website":" \nProdus disponibil in magazine si online"));
 	}else {
 			System.out.println(" Ghete de drumetie "+getMarca()+" adecvate sezonului de " +sezon+
-				"Specificatii:\nfactor aderenta-"+factorAderenta+"\ngreutate talpa-"+greutateTalpa+"\nmaterial-"+getMaterial()+
+				"\nSpecificatii:\nfactor aderenta-"+factorAderenta+"\ngreutate talpa-"+greutateTalpa+"\nmaterial-"+getMaterial()+
 					"\nProdus indisponibil-Stoc epuizat");
 
 		}
