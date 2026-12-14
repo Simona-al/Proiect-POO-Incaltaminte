@@ -1,0 +1,120 @@
+
+Stoc: 5
+Marca: H&M
+Materialul: PIELE
+Culoare: MARO
+Pretul: 350.0
+Marimea: 43
+An fabricatie - 2018
+Editie limitata - true
+Durata fabricatie (ore) - 12
+Designer colaborator - ARMANI
+Tara de origine - ITALIA
+
+Stoc: 0
+Marca: GEOX
+Materialul: PIELE
+Culoare: NEGRU
+Pretul: 400.0
+Marimea: 41
+An fabricatie - 2022
+Editie limitata - false
+Durata fabricatie (ore) - 8
+Designer colaborator - nu are
+Tara de origine - ROMANIA
+
+Stoc: 12
+Marca: ECCO
+Materialul: PIELE
+Culoare: BEJ
+Pretul: 520.0
+Marimea: 42
+An fabricatie - 2019
+Editie limitata - false
+Durata fabricatie (ore) - 10
+Designer colaborator - nu are
+Tara de origine - DANEMARCA
+
+Stoc: 3
+Marca: GUCCI
+Materialul: PIELE
+Culoare: ALB
+Pretul: 1800.0
+Marimea: 40
+An fabricatie - 2018
+Editie limitata - true
+Durata fabricatie (ore) - 30
+Designer colaborator - GUCCI ATELIER
+Tara de origine - ITALIA
+
+Stoc: 20
+Marca: PULL&BEAR
+Materialul: TEXTIL
+Culoare: GRI
+Pretul: 150.0
+Marimea: 44
+An fabricatie - 2024
+Editie limitata - false
+Durata fabricatie (ore) - 3
+Designer colaborator - nu are
+Tara de origine - TURCIA
+
+Stoc: 0
+Marca: HUGO BOSS
+Materialul: PIELE
+Culoare: NEGRU
+Pretul: 950.0
+Marimea: 43
+An fabricatie - 2021
+Editie limitata - true
+Durata fabricatie (ore) - 18
+Designer colaborator - HUGO BOSS
+Tara de origine - GERMANIA
+
+Stoc: 8
+Marca: TIMBERLAND
+Materialul: NUBUC
+Culoare: GALBEN
+Pretul: 600.0
+Marimea: 45
+An fabricatie - 2018
+Editie limitata - false
+Durata fabricatie (ore) - 14
+Designer colaborator - ARMANI
+Tara de origine - SUA
+
+Stoc: 6
+Marca: VANS
+Materialul: PANZA
+Culoare: ALBASTRU
+Pretul: 300.0
+Marimea: 39
+An fabricatie - 2025
+Editie limitata - true
+Durata fabricatie (ore) - 5
+Designer colaborator - SUPREME
+Tara de origine - VIETNAM
+
+Stoc: 14
+Marca: TOMMY HILFIGER
+Materialul: PIELE
+Culoare: MARO
+Pretul: 450.0
+Marimea: 42
+An fabricatie - 2018
+Editie limitata - false
+Durata fabricatie (ore) - 9
+Designer colaborator - nu are
+Tara de origine - PORTUGALIA
+
+Stoc: 2
+Marca: DR. MARTENS
+Materialul: PIELE
+Culoare: VISINIU
+Pretul: 700.0
+Marimea: 41
+An fabricatie - 2017
+Editie limitata - true
+Durata fabricatie (ore) - 16
+Designer colaborator - RICK OWENS
+Tara de origine - ANGLIA

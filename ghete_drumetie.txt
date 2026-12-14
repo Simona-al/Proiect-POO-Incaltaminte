@@ -1,0 +1,120 @@
+
+Stoc: 10
+Marca: NIKE
+Materialul: GORE-TEX
+Culoare: NEGRU
+Pretul: 650.0
+Marimea: 42
+Factor de aderenta - VIBRAM
+Sezon recomandat - IARNA
+ Numar de perechi disponibile in magazin - 4
+Exclusiv Online - false
+Greutate talpa - 1.2
+
+Stoc: 5
+Marca: COLUMBIA
+Materialul: PIELE
+Culoare: MARO
+Pretul: 500.0
+Marimea: 40
+Factor de aderenta - OMNI-GRIP
+Sezon recomandat - VARA
+ Numar de perechi disponibile in magazin - 0
+Exclusiv Online - true
+Greutate talpa - 1.0
+
+Stoc: 0
+Marca: ADIDAS
+Materialul: TEXTIL
+Culoare: GRI
+Pretul: 420.0
+Marimea: 41
+Factor de aderenta - VIBRAM
+Sezon recomandat - VARA
+ Numar de perechi disponibile in magazin - 0
+Exclusiv Online - false
+Greutate talpa - 0.9
+
+Stoc: 8
+Marca: QUECHUA
+Materialul: SINTETIC
+Culoare: VERDE
+Pretul: 300.0
+Marimea: 43
+Factor de aderenta - CONTAGRIP
+Sezon recomandat - TOAMNA
+ Numar de perechi disponibile in magazin - 3
+Exclusiv Online - false
+Greutate talpa - 1.1
+
+Stoc: 12
+Marca: NIKE
+Materialul: PIELE
+Culoare: MARO
+Pretul: 900.0
+Marimea: 44
+Factor de aderenta - VIBRAM
+Sezon recomandat - IARNA
+ Numar de perechi disponibile in magazin - 6
+Exclusiv Online - false
+Greutate talpa - 1.5
+
+Stoc: 3
+Marca: SCARPA
+Materialul: GORE-TEX
+Culoare: ALBASTRU
+Pretul: 780.0
+Marimea: 39
+Factor de aderenta - VIBRAM
+Sezon recomandat - TOAMNA
+ Numar de perechi disponibile in magazin - 0
+Exclusiv Online - true
+Greutate talpa - 1.3
+
+Stoc: 0
+Marca: LOWA
+Materialul: PIELE
+Culoare: NEGRU
+Pretul: 850.0
+Marimea: 45
+Factor de aderenta - VIBRAM
+Sezon recomandat - IARNA
+ Numar de perechi disponibile in magazin - 0
+Exclusiv Online - false
+Greutate talpa - 1.4
+
+Stoc: 15
+Marca: ADIDAS
+Materialul: TEXTIL
+Culoare: ROSU
+Pretul: 250.0
+Marimea: 38
+Factor de aderenta - STANDARD
+Sezon recomandat - PRIMAVARA
+ Numar de perechi disponibile in magazin - 9
+Exclusiv Online - false
+Greutate talpa - 0.8
+
+Stoc: 7
+Marca: THE NORTH FACE
+Materialul: GORE-TEX
+Culoare: PORTOCALIU
+Pretul: 720.0
+Marimea: 42
+Factor de aderenta - VIBRAM
+Sezon recomandat - IARNA
+ Numar de perechi disponibile in magazin - 0
+Exclusiv Online - true
+Greutate talpa - 1.2
+
+Stoc: 20
+Marca: DECATHLON
+Materialul: SINTETIC
+Culoare: NEGRU
+Pretul: 200.0
+Marimea: 41
+Factor de aderenta - CONTAGRIP
+Sezon recomandat - VARA
+ Numar de perechi disponibile in magazin - 11
+Exclusiv Online - false
+Greutate talpa - 0.7
