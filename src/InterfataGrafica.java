@@ -227,7 +227,7 @@ public class InterfataGrafica extends JFrame {
                 }
             }
 
-            // Prindem tot ce scrie functia ta de filtru cu System.out si il afisam in fereastra
+            // Prindem tot ce scrie functia de filtru cu System.out si il afisam in fereastra
             PrintStream consola = System.out;
             ByteArrayOutputStream captura = new ByteArrayOutputStream();
             System.setOut(new PrintStream(captura, true));

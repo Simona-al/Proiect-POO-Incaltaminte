@@ -92,6 +92,10 @@ public class Main {
         sandale[9] = new Sandale(6, "Ecco", "Piele", "Maro", 480, 41, "Catarama", 3, 2.5, true, "Casual");
 
 
+        scrierePapuci(papuci);
+        scriereSandale(sandale);
+//        citireFisier("papuci.txt");
+//        citireFisier("sandale.txt");
 
 
         scrierePantofiCasual(pantofi_casual);
@@ -276,6 +280,28 @@ public class Main {
         }
         if (!gasit) {
             System.out.println("Nu s-au gasit sandale care sa indeplineasca conditiile introduse!");
+        }
+    }
+
+    public static void scrierePapuci(Object[] papuci) {
+        try (PrintWriter pw = new PrintWriter(new FileWriter("papuci.txt"))) {
+            for (int i = 0; i < papuci.length; i++) {
+                pw.println(papuci[i].toString());
+            }
+            System.out.println("Papucii au fost salvati in fisier!");
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea in fisierul papuci.txt!");
+        }
+    }
+
+    public static void scriereSandale(Object[] sandale) {
+        try (PrintWriter pw = new PrintWriter(new FileWriter("sandale.txt"))) {
+            for (int i = 0; i < sandale.length; i++) {
+                pw.println(sandale[i].toString());
+            }
+            System.out.println("Sandalele au fost salvate in fisier!");
+        } catch (IOException e) {
+            System.out.println("Eroare la scrierea in fisierul sandale.txt!");
         }
     }
 }
